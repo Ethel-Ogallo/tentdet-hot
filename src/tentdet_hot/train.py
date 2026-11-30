@@ -21,6 +21,7 @@ def build_train_config(config: dict) -> TrainConfig:
     validation = config["validation"]
     output = config["output"]
     hardware = config["hardware"]
+    logging = config["logging"]
 
     return TrainConfig(
         dataset_file=data["dataset_file"],
@@ -39,7 +40,6 @@ def build_train_config(config: dict) -> TrainConfig:
         accelerator=hardware["accelerator"],
         devices=hardware["devices"],
         num_workers=hardware["num_workers"],
-        logging = config["logging"],
         wandb=logging["wandb"],
         mlflow=logging["mlflow"],
         tensorboard=logging["tensorboard"],
