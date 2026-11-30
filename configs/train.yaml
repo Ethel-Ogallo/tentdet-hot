@@ -7,7 +7,6 @@ model:
   resolution: 512
 
 # Dataset
-# Dataset
 data:
   dataset_dir: "data/xview"
   dataset_file: "coco"

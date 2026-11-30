@@ -39,7 +39,7 @@ def build_train_config(config: dict) -> TrainConfig:
         accelerator=hardware["accelerator"],
         devices=hardware["devices"],
         num_workers=hardware["num_workers"],
-        logging = config["logging"]
+        logging = config["logging"],
         wandb=logging["wandb"],
         mlflow=logging["mlflow"],
         tensorboard=logging["tensorboard"],
