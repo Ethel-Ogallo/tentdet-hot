@@ -7,7 +7,7 @@ __pycache__/
 data/
 
 # Training outputs
-outputs/
+output/
 *.pth
 *.pt
 *.ckpt
