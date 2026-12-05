@@ -4,7 +4,7 @@ __pycache__/
 *.py[cod]
 
 # Data
-data/
+data*/
 
 # Training outputs
 output/
