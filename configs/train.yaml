@@ -5,6 +5,7 @@ model:
   name: "rfdetr_small"
   num_classes: 1
   resolution: 512
+  pretrain_weights: "rf-detr-small.pth"
 
 # Dataset
 data:

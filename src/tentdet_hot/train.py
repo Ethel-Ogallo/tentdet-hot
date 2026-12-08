@@ -7,11 +7,23 @@ from rfdetr.training import RFDETRModelModule, RFDETRDataModule, build_trainer
 from pathlib import Path
 
 # model configuration
+# def build_model_config(config: dict) -> RFDETRSmallConfig:
+#     return RFDETRSmallConfig(
+#         num_classes=int(config["num_classes"]),
+#         resolution=int(config["resolution"]),
+#     )
+
+
 def build_model_config(config: dict) -> RFDETRSmallConfig:
     return RFDETRSmallConfig(
         num_classes=int(config["num_classes"]),
         resolution=int(config["resolution"]),
+        pretrain_weights=config.get(
+            "pretrain_weights",
+            "rf-detr-small.pth"
+        ),
     )
+
 
 
 # training configuration
